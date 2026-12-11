@@ -22,10 +22,13 @@ Saya senang bereksperimen dengan teknologi web modern, menyusun alur aplikasi ya
 ## 💻 Tumpukan Teknologi & Alat
 
 ### Bahasa Pemrograman
-<p align="left"><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=py" alt="Python" /></a>&nbsp;<a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=php" alt="PHP" /></a>&nbsp;<a href="https://go.dev/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=go" alt="Go" /></a>&nbsp;<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" /></a>&nbsp;<a href="https://www.rust-lang.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=rust" alt="Rust" /></a></p>
+<p align="left"><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=py" alt="Python" /></a>&nbsp;<a href="https://www.php.net/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=php" alt="PHP" /></a>&nbsp;<a href="https://go.dev/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=go" alt="Go" /></a>&nbsp;<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=js" alt="JavaScript" /></a>&nbsp;<a href="https://www.rust-lang.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=rust" alt="Rust" /></a>&nbsp;<a href="https://soliditylang.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=solidity" alt="Solidity" /></a></p>
 
 ### Kerangka Kerja & Pustaka
 <p align="left"><a href="https://laravel.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=laravel" alt="Laravel" /></a>&nbsp;<a href="https://nextjs.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=nextjs" alt="Next.js" /></a>&nbsp;<a href="https://vuejs.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=vuejs" alt="Vue.js" /></a>&nbsp;<a href="https://vercel.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=vercel" alt="Vercel" /></a></p>
+
+### Jaringan & Web3
+<p align="left"><a href="https://ethereum.org/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white" height="48" alt="Ethereum" /></a>&nbsp;<a href="https://sepolia.etherscan.io/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Sepolia-Testnet-627EEA?style=for-the-badge&logo=ethereum&logoColor=white" height="48" alt="Sepolia" /></a></p>
 
 ### Basis data
 <p align="left"><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" /></a></p>
