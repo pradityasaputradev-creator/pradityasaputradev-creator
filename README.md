@@ -17,8 +17,6 @@ Saya senang bereksperimen dengan teknologi web modern, menyusun alur aplikasi ya
 - 🔍 Selalu penasaran tentang bagaimana antarmuka *frontend* bekerja selaras dengan logika *backend* di balik layar.
 - 🎯 Terus belajar dan membangun hal-hal baru yang relevan serta enak digunakan.
 
----
-
 ## 💻 Tumpukan Teknologi & Alat
 
 ### Bahasa Pemrograman
