@@ -49,6 +49,16 @@ Saya senang bereksperimen dengan teknologi web modern, menyusun alur aplikasi ya
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=pradityasaputradev-creator&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
+### Contribution Activity
+
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pradityasaputradev-creator/pradityasaputradev-creator/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pradityasaputradev-creator/pradityasaputradev-creator/output/pacman-contribution-graph.svg" />
+    <img alt="github-contribution-pacman" src="https://raw.githubusercontent.com/pradityasaputradev-creator/pradityasaputradev-creator/output/pacman-contribution-graph-dark.svg" />
+  </picture>
+</p>
+
 ---
 
 ## 🤝 Mari Terhubung
