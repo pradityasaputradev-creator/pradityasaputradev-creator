@@ -31,7 +31,7 @@ Saya senang bereksperimen dengan teknologi web modern, menyusun alur aplikasi ya
 <p align="left"><a href="https://ethereum.org/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Ethereum-3C3C3D?style=for-the-badge&logo=ethereum&logoColor=white" height="48" alt="Ethereum" /></a>&nbsp;<a href="https://sepolia.etherscan.io/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/Sepolia-Testnet-627EEA?style=for-the-badge&logo=ethereum&logoColor=white" height="48" alt="Sepolia" /></a></p>
 
 ### Basis data
-<p align="left"><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" /></a></p>
+<p align="left"><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" /></a>&nbsp;<a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" /></a></p>
 
 ### Alat Pengembangan
 <p align="left"><a href="https://github.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>&nbsp;<a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=docker" alt="Docker" /></a>&nbsp;<a href="https://n8n.io/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/n8n-242938?style=for-the-badge&logo=n8n&logoColor=EA4B71" height="48" alt="n8n" /></a></p>
