@@ -1,4 +1,8 @@
-# Hi there, I'm Aditya 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-dark.svg" />
+  <img alt="Aditya Hero Banner" src="./assets/hero-dark.svg" width="100%" />
+</picture>
 
 **Mahasiswa Informatika Universitas IPWIJA | Full-Stack Web Developer**
 
