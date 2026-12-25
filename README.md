@@ -4,22 +4,13 @@
   <img alt="Aditya Hero Banner" src="./assets/hero-dark.svg" width="100%" />
 </picture>
 
-**Mahasiswa Informatika Universitas IPWIJA | Full-Stack Web Developer**
+## Tentang
 
-Saya adalah mahasiswa Informatika di **Universitas IPWIJA** yang berfokus pada pengembangan web **Full-Stack**, mulai dari perancangan antarmuka hingga logika sistem dan *backend*.
+Mahasiswa Informatika di **Universitas IPWIJA** dengan fokus pada **Full-Stack & DevOps**—membangun aplikasi web modular, alur operasional, dan lingkungan *deployment* berbasis kontainer. Dalam pengembangan proyek seperti sistem ERP baja dan PMB, saya menata struktur modul, basis data, serta *reverse proxy* agar perubahan lebih mudah dirawat.
 
-Saya senang bereksperimen dengan teknologi web modern, menyusun alur aplikasi yang rapi, dan membangun proyek-proyek menantang untuk terus meningkatkan keterampilan teknis saya.
+Saya menghubungkan keputusan teknis dengan hasil yang terukur: *build* yang dapat diulang, alur rilis yang minim friksi, dan antarmuka yang jelas. Eksperimen saya di **Go**, **Rust**, dan **Solidity** mengikuti standar yang sama—fokus pada kejelasan *state* dan batas kegagalan.
 
 ---
-
-## 🚀 Tentang Saya
-
-- 🎓 Mahasiswa Informatika Universitas IPWIJA.
-- 💻 Fokus pada pengembangan web **Full-Stack** menggunakan **Laravel**, **Blade**, dan **Tailwind CSS**.
-- 🌱 Saat ini aktif mendalami arsitektur aplikasi, alur *UI/UX* yang fungsional, dan lingkungan pengembangan modern.
-- 🛠️ Senang membangun proyek-proyek eksploratif sebagai sarana latihan dan portofolio di GitHub.
-- 🔍 Selalu penasaran tentang bagaimana antarmuka *frontend* bekerja selaras dengan logika *backend* di balik layar.
-- 🎯 Terus belajar dan membangun hal-hal baru yang relevan serta enak digunakan.
 
 ## 💻 Tumpukan Teknologi & Alat
 
