@@ -6,9 +6,9 @@
 
 ## Tentang
 
-Mahasiswa Informatika di **Universitas IPWIJA** dengan fokus pada **Full-Stack & DevOps**—membangun aplikasi web modular, alur operasional, dan lingkungan *deployment* berbasis kontainer. Dalam pengembangan proyek seperti sistem ERP baja dan PMB, saya menata struktur modul, basis data, serta *reverse proxy* agar perubahan lebih mudah dirawat.
+Informatics student at **Universitas IPWIJA** — wiring up **Web Dev & DevOps** from the ground up. I build modular web apps, clean backend flows, and containerized deployments with clear module boundaries, disciplined schemas, and reverse proxies that keep changes from bleeding into the core.
 
-Saya menghubungkan keputusan teknis dengan hasil yang terukur: *build* yang dapat diulang, alur rilis yang minim friksi, dan antarmuka yang jelas. Eksperimen saya di **Go**, **Rust**, dan **Solidity** mengikuti standar yang sama—fokus pada kejelasan *state* dan batas kegagalan.
+Every technical call is anchored to proof: reproducible builds, measurable routing and caching, and interfaces that don't get in the way. My experiments in **Go**, **Rust**, and **Solidity** run on the same rules — explicit state and unforgiving failure boundaries.
 
 ---
 
@@ -27,7 +27,7 @@ Saya menghubungkan keputusan teknis dengan hasil yang terukur: *build* yang dapa
 <p align="left"><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" /></a>&nbsp;<a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=postgres" alt="PostgreSQL" /></a></p>
 
 ### Alat Pengembangan
-<p align="left"><a href="https://github.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>&nbsp;<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=git" alt="Git" /></a>&nbsp;<a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=docker" alt="Docker" /></a>&nbsp;<a href="https://n8n.io/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/n8n-242938?style=for-the-badge&logo=n8n&logoColor=EA4B71" height="48" alt="n8n" /></a></p>
+<p align="left"><a href="https://github.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=github" alt="GitHub" /></a>&nbsp;<a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=git" alt="Git" /></a>&nbsp;<a href="https://www.linux.org/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=linux" alt="Linux" /></a>&nbsp;<a href="https://www.docker.com/" target="_blank" rel="noreferrer"><img src="https://skillicons.dev/icons?i=docker" alt="Docker" /></a>&nbsp;<a href="https://n8n.io/" target="_blank" rel="noreferrer"><img src="https://img.shields.io/badge/n8n-242938?style=for-the-badge&logo=n8n&logoColor=EA4B71" height="48" alt="n8n" /></a></p>
 
 ---
 
